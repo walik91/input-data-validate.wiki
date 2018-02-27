@@ -4,6 +4,6 @@
 2. [Check data object](Check-data-object)
 3. [Check single data](Check-single-data)
 4. Rules
-     * String
+     * [String](String)
      * Number
      * ArrayOf
