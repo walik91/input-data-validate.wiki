@@ -1,4 +1,3 @@
-# Check data-object
 ```js
 validate.check({
    username: validate.string.isRequired,
